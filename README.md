@@ -28,7 +28,7 @@ Built weekly from the latest upstream git tag.
 ghcr.io/thehonker/comfyui:rocm6.3-stable
 ```
 
-Stable: `v0.46.0` (2026-11-22)
+Stable: `v0.46.0` (2026-11-29)
 
 ### Tags
 
