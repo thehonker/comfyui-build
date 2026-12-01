@@ -16,7 +16,7 @@ Built daily from the ComfyUI `master` branch.
 ghcr.io/thehonker/comfyui:rocm6.3-latest
 ```
 
-Nightly: [`77a66bf`](https://github.com/comfyanonymous/ComfyUI/commit/77a66bf383752e8de414fded865bbe72d27e7e7f) (2026-11-30)
+Nightly: [`3b91771`](https://github.com/comfyanonymous/ComfyUI/commit/3b9177116cf537d4b31b5d09662743767dc60fa6) (2026-12-01)
 
 ### Stable
 
